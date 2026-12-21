@@ -1208,6 +1208,22 @@ body.entry-running #palace-world *,body.entry-running #gate .gate-aurora{animati
   #gate #open-envelope.open-cta { font-size: 8.5px; letter-spacing: .025em; max-width: calc(100vw - 54px); }
 }
 </style>
+<style id="rsvp-espejo-sin-cuadro">
+/* El marco de cristal es una imagen transparente: quitar únicamente el rectángulo generado por la sombra heredada. */
+#rsvp .crystal-form.mirror-rsvp.crystal-image-mirror,
+.crystal-form.mirror-rsvp.crystal-image-mirror {
+  background-color: transparent !important;
+  box-shadow: none !important;
+  outline: none !important;
+}
+.crystal-form.mirror-rsvp.crystal-image-mirror::before {
+  background-color: transparent !important;
+  box-shadow: none !important;
+  filter: none !important;
+  border: 0 !important;
+  outline: none !important;
+}
+</style>
 </head>
 <body><div id="palace-world" aria-hidden="true"><div class="palace-room"></div><div class="palace-moonlight"></div><div class="palace-rays"></div><div class="palace-pillar left"></div><div class="palace-pillar right"></div><div class="palace-dust"></div></div>
   <!-- ENTRADA: sobre tridimensional, centrado también en móvil -->
@@ -1385,7 +1401,7 @@ body.entry-running #palace-world *,body.entry-running #gate .gate-aurora{animati
       <p class="light-eyebrow">CONFIRMAR</p>
       <h2 id="rsvp-title" class="light-script">Confirma tu asistencia</h2>
       <div class="flourish" aria-hidden="true">────── ❈ ──────</div>
-      <p class="serif-note">Por favor confirma antes del <strong>15 de diciembre de 2026.</strong></p>
+      
       <div class="crystal-form mirror-rsvp crystal-image-mirror" aria-label="Espejo de cristal con formulario de confirmación">
         
         <p class="rsvp-intro">¿Nos acompañas a celebrar los XV años de Valentina?</p>
